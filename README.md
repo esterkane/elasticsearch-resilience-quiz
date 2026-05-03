@@ -2,6 +2,10 @@
 
 Interactive Google Colab quiz for practising Elasticsearch, Kafka, Kubernetes, gRPC, Node.js, TypeScript, MongoDB, and Datadog concepts.
 
+## Summary
+
+This repository contains a standalone Colab-friendly Python quiz runner for practising search and distributed-systems judgement. It focuses on real engineering trade-offs across Elasticsearch relevance, ingestion pipelines, schema evolution, performance tuning, observability, and resilience patterns such as retries, timeouts, circuit breakers, backoff, bulkheads, probes, and caching.
+
 ## Purpose
 
 This quiz helps engineers test practical judgement around:
